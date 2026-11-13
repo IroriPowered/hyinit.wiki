@@ -1,6 +1,6 @@
 # Changelog
 
-[Home](Home.md)
+[Home](Home)
 
 ## 0.3.0
 

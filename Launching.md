@@ -1,6 +1,6 @@
 # Launching
 
-[Home](Home.md) · [manifest.json](Manifest)
+[Home](Home) · [manifest.json](Manifest)
 
 ## Run the server
 

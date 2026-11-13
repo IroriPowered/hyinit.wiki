@@ -1,6 +1,6 @@
 # manifest.json
 
-[Home](Home.md) · [Launching](Launching.md)
+[Home](Home) · [Launching](Launching)
 
 Put `manifest.json` at the root of your plugin JAR. In a standard Gradle project, place it in `src/main/resources/manifest.json`.
 
